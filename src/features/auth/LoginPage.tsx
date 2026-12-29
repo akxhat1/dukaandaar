@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { Store } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
+import { isSupabaseConfigured, supabase } from '@/lib/supabase';
 import { useAuth } from './AuthContext';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
@@ -33,6 +33,11 @@ export function LoginPage() {
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
     setError(null);
+
+    if (!isSupabaseConfigured) {
+      setError('Supabase is not configured. Check .env.local for VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY, then restart pnpm dev.');
+      return;
+    }
 
     if (!email.trim() || !password) {
       setError('Enter your email and password.');

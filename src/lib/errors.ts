@@ -17,7 +17,7 @@ export function toFriendlyError(err: unknown, fallback = 'Something went wrong. 
   if (!raw) return fallback;
 
   if (raw.includes('Failed to fetch') || raw.includes('NetworkError') || raw.includes('network')) {
-    return 'Network error. Please check your connection and retry.';
+    return 'Network error reaching Supabase. Check your connection, DNS/VPN, or browser blockers and retry.';
   }
 
   if (raw.includes('INSUFFICIENT_STOCK')) {
