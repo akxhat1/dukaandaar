@@ -1,7 +1,7 @@
 # DukaanDaar
 
 **Bol ke order karo. Bol ke dukaan chalao.**
-*CodeSolstice 2026–27 — Wildcard Track — Team AVENGERZ*
+
 
 DukaanDaar is a voice-powered local-commerce platform for neighbourhood kirana stores, grocers, and dairies. Customers discover trusted local shops, order ahead by voice, text, or handwritten list photo, and collect their packed order using a single-use pickup QR or 6-digit PIN. Shopkeepers manage a single shared inventory across walk-in counter billing (manual and voice) and online pickup orders.
 
